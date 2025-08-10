@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* Reset Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body Styling */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to right, #f8c291, #6a89cc);
+    color: black;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 500px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease-in-out;
+}
+
+/* Ensure the Questionnaire container is scrollable */
+#questionnaire {
+    max-height: 80vh;
+    overflow-y: auto;
+    padding-bottom: 20px;
+}
+
+/* Make questions scrollable within a limited height */
+#questions-container {
+    max-height: 60vh; 
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+/* Style for scrollbar */
+#questions-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+#questions-container::-webkit-scrollbar-thumb {
+    background: #6a89cc;
+    border-radius: 4px;
+}
+
+.container:hover {
+    transform: scale(1.02);
+}
+
+/* Headings */
+h1, h2 {
+    font-size: 26px;
+    font-weight: 600;
+}
+
+/* Input fields and buttons */
+input[type="text"], input[type="password"], input[type="radio"] {
+    padding: 10px;
+    margin: 10px 0;
+    width: 100%;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 20px;
+    margin-top: 10px;
+    background-color: #6a89cc;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #4a69bd;
+}
+
+/* Links and Text Styling */
+.signup-text {
+    font-size: 14px;
+}
+
+.signup-text a {
+    color: #6a89cc;
+    text-decoration: none;
+}
+
+.signup-text a:hover {
+    text-decoration: underline;
+}
+
+.hidden {
+    display: none;
+}
+
+.primary-btn {
+    background-color: #6a89cc;
+    border-radius: 5px;
+}
+
+.secondary-btn {
+    background-color: #f7b731;
+    border-radius: 5px;
+}

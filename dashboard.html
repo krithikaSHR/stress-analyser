@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Stress Analyzer</title>
+    <link rel="stylesheet" href="proj.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome, <span id="user-name"></span></h1>
+        <button class="primary-btn" onclick="startQuestionnaire()">Start Questionnaire</button>
+        <button class="secondary-btn" onclick="logout()">Logout</button>
+    </div>
+
+    <div id="work-type-selection" class="container hidden">
+        <h2>Select Your Work Type</h2>
+        <div class="work-type-container">
+            <button class="work-type-btn" onclick="loadQuestions('hybrid')">Hybrid</button>
+            <button class="work-type-btn" onclick="loadQuestions('remote')">Remote</button>
+            <button class="work-type-btn" onclick="loadQuestions('office')">Office</button>
+        </div>
+    </div>
+
+    <div id="questionnaire" class="container hidden">
+        <h2>Questionnaire</h2>
+        <form id="questionnaire-form">
+            <div id="questions-container"></div>
+            <button type="submit" class="primary-btn">Submit</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

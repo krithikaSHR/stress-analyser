@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stress Questionnaire</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <div id="page1" class="page active">
+            <h2>Stress Questionnaire</h2>
+            <form id="stressForm">
+                <label for="q1">Question 1: Your work pressure is high? (1 = No, 2 = Yes)</label>
+                <input type="radio" name="q1" value="1"> No
+                <input type="radio" name="q1" value="2"> Yes
+                <br>
+
+                <label for="q2">Question 2: Do you have trouble sleeping? (1 = No, 2 = Yes)</label>
+                <input type="radio" name="q2" value="1"> No
+                <input type="radio" name="q2" value="2"> Yes
+                <br>
+
+                <label for="q3">Question 3: Are you anxious about your daily tasks? (1 = No, 2 = Yes)</label>
+                <input type="radio" name="q3" value="1"> No
+                <input type="radio" name="q3" value="2"> Yes
+                <br>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+        <div id="page3" class="page" style="display: none;">
+            <h2>Stress Level Result</h2>
+            <p id="resultText"></p>
+            <button onclick="showPage(1)">Back to Questionnaire</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
